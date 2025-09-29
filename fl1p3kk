@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Meet Lite app"
+git branch -M main
+git remote add origin https://github.com/ваш-username/meet-lite-europe.git
+git push -u origin main
